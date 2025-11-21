@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US States Map - HUMCOM1 Project</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: lightblue; 
+        margin: 0;
+        padding: 20px;
+    }
+    h1 { 
+        text-align: center; 
+        color: blue; 
+    }
+
+    #usMap {
+        display: block;
+        margin: 10px auto;
+        width: 100%;
+        max-width: 1024px;
+        border: 2px solid blue; 
+    }
+
+    .page {
+        display: none;
+        max-width: 800px; 
+        margin: 20px auto;
+        background: white;
+        padding: 10px; 
+        border: 1px solid lightgray; 
+    }
+
+    .page img {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid lightgray;
+        padding: 5px; 
+    }
+    th {
+        background: lightblue; 
+        color: black;
+    }
+
+    .back-btn {
+        background: blue;
+        color: white;
+        padding: 5px 10px; 
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 10px;
+        border: none; 
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h1>Click a State to Learn More</h1>
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Map_of_USA_with_state_names.svg/1024px-Map_of_USA_with_state_names.svg.png"
+     id="usMap"
+     usemap="#usmap"
+     alt="US Map">
+
+<map name="usmap">
+
+    <area shape="poly" coords="68,36,123,41,147,81,118,107,66,100,44,80"
+        onclick="openPage('washington')" title="Washington">
+
+    <area shape="poly" coords="17,224,76,224,118,206,147,239,152,293,103,309,33,290"
+        onclick="openPage('california')" title="California">
+
+    <area shape="poly" coords="450,452,584,349,622,347,662,398,614,445,468,528,438,490"
+        onclick="openPage('texas')" title="Texas">
+
+    <area shape="poly" coords="830,564,872,529,924,545,949,592,919,616,869,616"
+        onclick="openPage('florida')" title="Florida">
+
+    <area shape="poly" coords="927,79,962,82,994,115,998,151,922,175,878,173"
+        onclick="openPage('newyork')" title="New York">
+
+    <area shape="poly" coords="650,250,680,250,680,300,650,300"
+        onclick="openPage('illinois')" title="Illinois">
+
+    <area shape="poly" coords="880,200,920,200,920,250,880,250"
+        onclick="openPage('pennsylvania')" title="Pennsylvania">
+
+    <area shape="poly" coords="780,250,820,250,820,300,780,300"
+        onclick="openPage('ohio')" title="Ohio">
+
+    <area shape="poly" coords="200,400,250,400,250,450,200,450"
+        onclick="openPage('arizona')" title="Arizona">
+
+  
+    <area shape="poly" coords="100,300,150,300,150,350,100,350"
+        onclick="openPage('nevada')" title="Nevada">
+
+    <area shape="poly" coords="400,350,450,350,450,400,400,400"
+        onclick="openPage('colorado')" title="Colorado">
+
+    <area shape="poly" coords="750,450,800,450,800,500,750,500"
+        onclick="openPage('georgia')" title="Georgia">
+
+  
+    <area shape="poly" coords="700,200,750,200,750,250,700,250"
+        onclick="openPage('michigan')" title="Michigan">
+
+</map>
+
+<div class="page" id="newyork">
+    <h2>New York</h2>
+    <p>New York is known for NYC, diverse culture, and major financial and entertainment centers.</p>
+
+    <ul>
+        <li>Statue of Liberty</li>
+        <li>Times Square</li>
+        <li>Central Park</li>
+        <li>Niagara Falls</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~19.5 million</td></tr>
+        <tr><td>Capital</td><td>Albany</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Statue_of_Liberty_7.jpg/640px-Statue_of_Liberty_7.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="florida">
+    <h2>Florida</h2>
+    <p>Florida is the Sunshine State, famous for beaches, theme parks, and warm climate.</p>
+
+    <ul>
+        <li>Miami Beach</li>
+        <li>Disney World</li>
+        <li>Everglades</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~21 million</td></tr>
+        <tr><td>Capital</td><td>Tallahassee</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Miami_Beach%2C_Florida.jpg/640px-Miami_Beach%2C_Florida.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="texas">
+    <h2>Texas</h2>
+    <p>Texas is known for large landscapes, BBQ culture, cowboy heritage, and tech industries.</p>
+
+    <ul>
+        <li>Alamo</li>
+        <li>Space Center Houston</li>
+        <li>Big Bend National Park</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~29 million</td></tr>
+        <tr><td>Capital</td><td>Austin</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Alamo%2C_San_Antonio%2C_Texas.jpg/640px-The_Alamo%2C_San_Antonio%2C_Texas.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="california">
+    <h2>California</h2>
+    <p>California is the center of technology, entertainment, and natural wonders.</p>
+
+    <ul>
+        <li>Hollywood</li>
+        <li>Golden Gate Bridge</li>
+        <li>Yosemite</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~39 million</td></tr>
+        <tr><td>Capital</td><td>Sacramento</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Golden_Gate_Bridge_at_sunset.jpg/640px-Golden_Gate_Bridge_at_sunset.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="washington">
+    <h2>Washington</h2>
+    <p>Washington is known for forests, mountains, rain, and tech companies like Microsoft and Amazon.</p>
+
+    <ul>
+        <li>Mount Rainier</li>
+        <li>Space Needle</li>
+        <li>Olympic National Park</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~7.5 million</td></tr>
+        <tr><td>Capital</td><td>Olympia</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Seattle_-_Space_Needle_03-2012_img3.jpg/640px-Seattle_-_Space_Needle_03-2012_img3.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="illinois">
+    <h2>Illinois</h2>
+    <p>Illinois is known for Chicago, the Great Lakes, and its role in American history.</p>
+
+    <ul>
+        <li>Chicago</li>
+        <li>Millennium Park</li>
+        <li>Abraham Lincoln's Home</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~12.8 million</td></tr>
+        <tr><td>Capital</td><td>Springfield</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Chicago_skyline%2C_viewed_from_John_Hancock_Center.jpg/640px-Chicago_skyline%2C_viewed_from_John_Hancock_Center.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+<div class="page" id="pennsylvania">
+    <h2>Pennsylvania</h2>
+    <p>Pennsylvania is known for Philadelphia, Pittsburgh, and its historical significance.</p>
+
+    <ul>
+        <li>Liberty Bell</li>
+        <li>Gettysburg</li>
+        <li>Hershey's Chocolate World</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~13 million</td></tr>
+        <tr><td>Capital</td><td>Harrisburg</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Liberty_Bell%2C_Philadelphia%2C_Pennsylvania.jpg/640px-Liberty_Bell%2C_Philadelphia%2C_Pennsylvania.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="ohio">
+    <h2>Ohio</h2>
+    <p>Ohio is known for the Rock and Roll Hall of Fame and its central location.</p>
+
+    <ul>
+        <li>Rock and Roll Hall of Fame</li>
+        <li>Cleveland Museum of Art</li>
+        <li>Amish Country</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~11.7 million</td></tr>
+        <tr><td>Capital</td><td>Columbus</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Rock_and_Roll_Hall_of_Fame.jpg/640px-Rock_and_Roll_Hall_of_Fame.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+<div class="page" id="arizona">
+    <h2>Arizona</h2>
+    <p>Arizona is known for deserts, canyons, and the Grand Canyon.</p>
+
+    <ul>
+        <li>Grand Canyon</li>
+        <li>Sedona</li>
+        <li>Phoenix</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~7.2 million</td></tr>
+        <tr><td>Capital</td><td>Phoenix</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Grand_Canyon_from_Pima_Point.jpg/640px-Grand_Canyon_from_Pima_Point.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+<div class="page" id="nevada">
+    <h2>Nevada</h2>
+    <p>Nevada is known for Las Vegas, deserts, and gambling.</p>
+
+    <ul>
+        <li>Las Vegas Strip</li>
+        <li>Valley of Fire</li>
+        <li>Lake Tahoe</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~3.1 million</td></tr>
+        <tr><td>Capital</td><td>Carson City</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Las_Vegas_Strip_at_night.jpg/640px-Las_Vegas_Strip_at_night.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="colorado">
+    <h2>Colorado</h2>
+    <p>Colorado is known for mountains, skiing, and Rocky Mountain National Park.</p>
+
+    <ul>
+        <li>Rocky Mountains</li>
+        <li>Denver</li>
+        <li>Mesa Verde</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~5.8 million</td></tr>
+        <tr><td>Capital</td><td>Denver</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Rocky_Mountain_National_Park.jpg/640px-Rocky_Mountain_National_Park.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="georgia">
+    <h2>Georgia</h2>
+    <p>Georgia is known for Atlanta, peaches, and Southern hospitality.</p>
+
+    <ul>
+        <li>Stone Mountain</li>
+        <li>Savannah</li>
+        <li>Martin Luther King Jr. National Historical Park</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~10.7 million</td></tr>
+        <tr><td>Capital</td><td>Atlanta</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Stone_Mountain.jpg/640px-Stone_Mountain.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<div class="page" id="michigan">
+    <h2>Michigan</h2>
+    <p>Michigan is known for the Great Lakes, Detroit, and auto industry.</p>
+
+    <ul>
+        <li>Detroit</li>
+        <li>Sleeping Bear Dunes</li>
+        <li>Cherry Festival</li>
+    </ul>
+
+    <table>
+        <tr><th>Aspect</th><th>Detail</th></tr>
+        <tr><td>Population</td><td>~10 million</td></tr>
+        <tr><td>Capital</td><td>Lansing</td></tr>
+    </table>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Detroit_skyline_from_Belle_Isle.jpg/640px-Detroit_skyline_from_Belle_Isle.jpg">
+
+    <span class="back-btn" onclick="goBack()">Back</span>
+</div>
+
+
+<script>
+function openPage(pageId) {
+    document.getElementById("usMap").style.display = "none";
+    document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+    document.getElementById(pageId).style.display = "block";
+    window.scrollTo(0,0);
+}
+
+function goBack() {
+    document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+    document.getElementById("usMap").style.display = "block";
+    window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
